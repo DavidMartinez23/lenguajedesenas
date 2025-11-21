@@ -1,0 +1,17 @@
+{
+    "Bicileta": 0,
+    "Nacer": 1,
+    "Necesitar": 2,
+    "Otro": 3,
+    "Pais": 4,
+    "Persona": 5,
+    "Reunion": 6,
+    "Sordo": 7,
+    "Tarde": 8,
+    "Un": 9,
+    "Visitar": 10,
+    "pasado": 11,
+    "ver": 12,
+    "ya": 13,
+    "yo": 14
+}
